@@ -39,7 +39,9 @@ I have a soft spot for colorful character-driven worlds, indie animation, expres
 
 ## 🎧 A LITTLE MUSIC CORNER
 
-A few tracks I like! Click any title to open the audio directly in your browser — no playlist or jukebox needed. Press play in the browser's audio player.
+A few tracks I like! Each song has its **own play button** — no jukebox or playlist needed.
+
+**[♫ Open the music corner and play a track](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/)**
 
 
 ---
