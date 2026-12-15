@@ -1,53 +1,118 @@
-
 <div align="center">
 
-<img src="YOUR_SPROUT_BANNER.gif" width="100%">
+<img src="assets/github-banner.gif" width="100%" alt="Crepe's animated profile banner">
 
-<img src="YOUR_SPROUT_GIF.gif" width="180">
+<br>
 
-# 🌱 Welcome to my garden! 🍓
+<img src="assets/introduction.gif" width="72%" alt="Animated introduction">
 
-<img src="YOUR_BLINKIE.gif">
+# 🌼 Welcome to my little garden! 🌈
+### a Dandy's World-inspired corner of the internet
 
-**Hey! I'm Crepe!**
+**Hey, I'm Crepe!**  
+Character creator • artist • animator • worldbuilding enthusiast
 
-A little strawberry in a big digital garden.
+*“Every garden has a story. Some of them are a little stranger than others.”*
 
-<img src="YOUR_STRAWBERRY_DIVIDER.gif">
+[🌱 About me](#-about-the-creator) · [🎨 Interests](#-things-i-love) · [🧪 Projects](#-projects--experiments) · [🍬 Dandy's World](#-dandys-world-corner) · [💻 Tech](#-around-the-workbench)
+
+---
 
 </div>
 
-## 🍰 About me
+## 🌱 About the creator
 
-- 🌱 Name: Crepe
-- 🍓 Interests: Dandy's World, character creation, worldbuilding
-- 🌼 Currently working on: Rift Watch
-- 💻 Learning: HTML, CSS, JavaScript
+Hi! I'm **Crepe**, an artist and creative person who enjoys building characters, alternate universes, stories, and little digital projects.
 
-## 🌷 My projects
+I like projects with personality: colorful worlds, memorable characters, strange mysteries, and the occasional unsettling twist. My interests tend to grow into full-on creative rabbit holes — and this profile is where a few of them meet!
+
+| 🌼 | A little about me |
+|:--|:--|
+| **Name** | Crepe |
+| **Creative interests** | Art, animation, character design, writing & worldbuilding |
+| **Current focus** | Dandy's World, Rift Watch, and personal projects |
+| **Learning** | HTML, CSS, JavaScript |
+| **Vibe** | Cute gardens, curious characters, and mysterious ichor |
+
+## 🎨 Things I love
+
+A few of the things you'll probably see around my projects:
+
+- 🌼 **Dandy's World** — toons, character designs, atmosphere, and fan creations.
+- 🎭 **Character creation** — original characters, redesigns, alternate forms, and reference sheets.
+- 📚 **Worldbuilding** — lore, relationships, timelines, and little details that make a setting feel alive.
+- 🎬 **Animation** — expressive poses, visual storytelling, and bringing characters to life.
+- 🕹️ **Games & indie media** — especially projects with strong art direction and memorable worlds.
+
+## 🧪 Projects & experiments
 
 <div align="center">
 
-| Project | Description |
-|:---:|:---|
-| 🌱 Rift Watch | An anomaly research regiment |
-| 🍓 Other projects | More coming soon! |
+| Project | What's growing there? |
+|:--:|:--|
+| 🌌 **Rift Watch** | An anomaly-research-themed creative regiment with original lore and events. |
+| 🎮 **Personal game concepts** | Horror ideas, unusual characters, and story-driven experiments. |
+| 🎨 **Character projects** | Designs, alternate universes, renders, and reference sheets. |
+| 💻 **Web experiments** | Learning projects, profile customization, and visual styling. |
 
 </div>
 
-## 💗 Things I like
-Dandy's world, CRK, FMA, other things
+> Projects may change, grow, or go on a little break while I work on other ideas!
+
+## 🍬 Dandy's World corner
 
 <div align="center">
 
-<img src="YOUR_SPROUT_STAMP.gif">
-<img src="YOUR_STRAWBERRY_STAMP.gif">
-<img src="YOUR_FLOWER_STAMP.gif">
+### Welcome to the garden!
+<img src="assets/Banner.gif" width="88%" alt="Animated garden banner">
 
 </div>
 
-## 🌿 Thanks for visiting!
+Dandy's World is one of my current creative interests. I especially enjoy exploring the characters, visual designs, atmosphere, and the contrast between its bright presentation and its more unsettling elements.
+
+**Things I enjoy making:**
+- Character-inspired designs and redesigns.
+- Alternate forms and AU concepts.
+- Renders, references, and visual experiments.
+- Lore ideas and character interactions.
+- Fan-made themes and other little projects.
+
+**Favorite toons:** Eclipse and Rodger 🌙 🔎
+
+*This section is about my fan interests and creations; it is not an official Dandy's World page.*
+
+## 🧵 Around the workbench
+
+I'm learning and experimenting with web development, especially ways to make pages feel more personal and expressive.
+
+| Tool / language | What I use it to explore |
+|:--|:--|
+| **HTML** | Page structure and profile layouts |
+| **CSS** | Color, layout, effects, and animation |
+| **JavaScript** | Interactive ideas and experiments |
+| **GitHub** | Keeping projects, notes, and creations together |
+
+## 🌷 A tiny garden gallery
+
+The repository's `assets/` folder contains the animated graphics used around this profile. I may add more dividers, stamps, character-themed decorations, and other visual extras as the garden grows.
 
 <div align="center">
-<img src="YOUR_ENDING_GIF.gif">
+
+<img src="assets/introduction.gif" width="42%" alt="Profile introduction animation">
+
+<br>
+
+**Thanks for stopping by!**  
+Take a look around, and have a wonderful day. 🌼
+
+<img src="assets/Banner.gif" width="72%" alt="Garden-themed animated ending">
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>🌱 Made with creativity, curiosity, and a little bit of ichor. 🌱</sub>
+
 </div>
