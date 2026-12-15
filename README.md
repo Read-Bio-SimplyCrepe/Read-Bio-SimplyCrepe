@@ -37,11 +37,11 @@ I have a soft spot for colorful character-driven worlds, indie animation, expres
 | **Things I'm learning** | HTML, CSS, JavaScript & GitHub |
 | **General energy** | Creative chaos with a side of ✨ silly ✨ |
 
-## 🎧 A LITTLE MUSIC CORNER
+## 🎧 CREPE'S LITTLE MUSIC BOX
 
-A few tracks I like! Each song has its **own play button** — no jukebox or playlist needed.
+A tiny soundtrack for drawing, daydreaming, and creative chaos! Open the music box to play the songs in the background; the mixtape goes in order and loops back to the beginning. Browsers may block autoplay, so press the start button if the music doesn't begin on its own.
 
-**[♫ Open the music corner and play a track](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/)**
+**[♫ Open the music box](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/)**
 
 
 ---
