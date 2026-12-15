@@ -4,353 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7c9e7">
-  <meta name="description" content="A tiny music box for Crepe's colorful corner of the internet.">
-  <title>Crepe's Music Box</title>
+  <title>Crepe's Music Corner</title>
   <style>
-    :root {
-      color-scheme: light;
-      --ink: #452d50;
-      --muted: #765d7e;
-      --pink: #f7c9e7;
-      --hot-pink: #d85ca7;
-      --lavender: #d9d0ff;
-      --cream: #fffaf0;
-      --paper: #fffefe;
-      --line: #c99abd;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      min-height: 100vh;
-      margin: 0;
-      padding: 32px 16px;
-      color: var(--ink);
-      font: 16px/1.55 "Trebuchet MS", Verdana, sans-serif;
-      background:
-        radial-gradient(#d88cbd 1px, transparent 1px),
-        linear-gradient(135deg, #fff2fa, #e9e2ff);
-      background-size: 14px 14px, auto;
-    }
-
-    a { color: #8b3975; }
-    a:focus-visible, audio:focus-visible { outline: 3px solid var(--hot-pink); outline-offset: 4px; }
-
-    main { width: min(820px, 100%); margin: 0 auto; }
-
-    .back-link {
-      display: inline-block;
-      margin: 0 0 14px 4px;
-      font-weight: 800;
-      text-decoration-thickness: 2px;
-      text-underline-offset: 3px;
-    }
-
-    .music-box {
-      overflow: hidden;
-      border: 3px solid var(--ink);
-      border-radius: 18px;
-      background: var(--cream);
-      box-shadow: 9px 9px 0 #a86e9a;
-    }
-
-    .box-header {
-      position: relative;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 116px;
-      align-items: center;
-      gap: 20px;
-      padding: 26px 28px;
-      border-bottom: 3px solid var(--ink);
-      background: linear-gradient(110deg, var(--pink), var(--lavender));
-    }
-
-    .eyebrow {
-      margin: 0;
-      font-size: .75rem;
-      font-weight: 900;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 5px 0 8px;
-      font-size: clamp(2rem, 7vw, 3.2rem);
-      line-height: 1.05;
-    }
-
-    .box-header p:last-child { max-width: 560px; margin: 0; }
-
-    .cassette {
-      display: grid;
-      place-items: center;
-      width: 112px;
-      height: 78px;
-      border: 3px solid var(--ink);
-      border-radius: 12px;
-      background: var(--cream);
-      box-shadow: 4px 4px 0 #b574a4;
-      transform: rotate(5deg);
-    }
-
-    .cassette-label {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      width: 76px;
-      height: 35px;
-      border: 2px solid var(--ink);
-      border-radius: 6px;
-      background: linear-gradient(90deg, #ffd8ee, #e2d9ff);
-    }
-
-    .reel {
-      width: 19px;
-      height: 19px;
-      border: 3px solid var(--ink);
-      border-radius: 50%;
-      background: radial-gradient(circle, var(--hot-pink) 0 3px, transparent 4px);
-    }
-
-    .cassette-window {
-      position: absolute;
-      width: 26px;
-      height: 7px;
-      margin-top: 52px;
-      border: 2px solid var(--ink);
-      border-radius: 4px;
-    }
-
-    .content { padding: 25px 28px 22px; }
-
-    .intro {
-      margin: 0 0 20px;
-      padding: 14px 16px;
-      border-left: 5px solid var(--hot-pink);
-      border-radius: 0 9px 9px 0;
-      background: #fff0f8;
-    }
-
-    .now-playing {
-      margin: 0 0 20px;
-      padding: 18px;
-      border: 2px solid var(--ink);
-      border-radius: 12px;
-      background: linear-gradient(110deg, #fff0f8, #f1edff);
-      box-shadow: 4px 4px 0 #d9b5d1;
-    }
-
-    .now-playing-label {
-      margin: 0 0 4px;
-      color: var(--muted);
-      font-size: .75rem;
-      font-weight: 900;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    .now-playing h2 { font-size: 1.15rem; }
-
-    .start-button, .track-button {
-      border: 2px solid var(--ink);
-      border-radius: 8px;
-      color: var(--ink);
-      background: var(--pink);
-      font: inherit;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .start-button { margin: 12px 0 0; padding: 9px 14px; }
-    .start-button:hover, .track-button:hover { background: var(--lavender); }
-    .start-button:focus-visible, .track-button:focus-visible { outline: 3px solid var(--hot-pink); outline-offset: 3px; }
-    .playback-status { min-height: 1.4em; margin: 8px 0 0; color: var(--muted); font-size: .85rem; }
-    audio { display: block; width: 100%; margin-top: 12px; accent-color: var(--hot-pink); }
-
-    .track {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin: 14px 0;
-      padding: 17px;
-      border: 2px solid var(--line);
-      border-radius: 12px;
-      background: var(--paper);
-      box-shadow: 3px 3px 0 #ead7e8;
-    }
-
-    .track-info { min-width: 0; }
-    .track-number {
-      color: var(--hot-pink);
-      font-size: .78rem;
-      font-weight: 900;
-      letter-spacing: .08em;
-    }
-
-    .track h2 { margin: 2px 0 0; font-size: 1.08rem; line-height: 1.35; }
-    .artist { margin: 3px 0 0; color: var(--muted); font-size: .9rem; }
-    .track-button { flex: 0 0 auto; padding: 7px 10px; background: #f5eaff; }
-    .track-button[aria-pressed="true"] { background: #ffd9ed; }
-
-    .listening-note {
-      margin: 20px 0 0;
-      color: var(--muted);
-      font-size: .9rem;
-      text-align: center;
-    }
-
-    footer {
-      padding: 17px 12px 0;
-      color: var(--muted);
-      font-size: .85rem;
-      text-align: center;
-    }
-
-    @media (max-width: 520px) {
-      body { padding: 20px 13px; }
-      .box-header { grid-template-columns: 1fr; gap: 15px; padding: 21px; }
-      .cassette { width: 98px; height: 68px; }
-      .content { padding: 19px 15px; }
-      .track { padding: 14px; }
-      .track h2 { font-size: 1rem; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; }
-    }
+    :root{color-scheme:light;--ink:#4c3154;--pink:#f7c9e7;--hot:#d85ca7;--lav:#d9d0ff;--cream:#fff9ed}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;padding:28px 16px;color:var(--ink);font:16px/1.5 "Trebuchet MS",Verdana,sans-serif;background-color:#f9e8f3;background-image:radial-gradient(#d88cbd 1px,transparent 1px),linear-gradient(135deg,#fff2fa,#e9e2ff);background-size:14px 14px,auto}
+    main{width:min(760px,100%);margin:0 auto}
+    .window{background:var(--cream);border:3px solid var(--ink);border-radius:15px;box-shadow:8px 8px 0 #a86e9a;overflow:hidden}
+    header{padding:20px 22px;background:linear-gradient(90deg,var(--pink),var(--lav));border-bottom:3px solid var(--ink)}
+    .eyebrow{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
+    h1{margin:4px 0;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1}
+    header p{margin:7px 0 0}
+    .content{padding:22px}
+    .note{margin:0 0 18px}
+    .track{padding:16px;margin:14px 0;background:#fff;border:2px solid #c99abd;border-radius:11px}
+    .track h2{font-size:1.05rem;margin:0}
+    .artist{margin:2px 0 8px;color:#795d7e;font-size:.9rem}
+    audio{display:block;width:100%;margin-top:10px;accent-color:var(--hot)}
+    footer{text-align:center;font-size:.82rem;margin-top:20px}
+    a{color:#8b3975}
+    @media(max-width:480px){.content{padding:15px}.track{padding:13px}}
   </style>
 </head>
 <body>
 <main>
-  <a class="back-link" href="https://github.com/Read-Bio-SimplyCrepe/Read-Bio-SimplyCrepe">← back to Crepe's bio</a>
-
-  <section class="music-box" aria-labelledby="page-title">
-    <header class="box-header">
-      <div>
-        <p class="eyebrow">✦ CREPE'S PERSONAL MUSIC BOX ✦</p>
-        <h1 id="page-title">♫ little songs, big feelings ♫</h1>
-        <p>A tiny soundtrack for my colorful corner of the internet — press play on whichever track feels right.</p>
-      </div>
-      <div class="cassette" aria-hidden="true">
-        <div class="cassette-label"><span class="reel"></span><span class="reel"></span></div>
-        <span class="cassette-window"></span>
-      </div>
+  <section class="window" aria-label="Music corner">
+    <header>
+      <div class="eyebrow">✦ CREPE'S PERSONAL MUSIC CORNER ✦</div>
+      <h1>♫ A few tracks I like ♫</h1>
+      <p>Choose a song and press play. Each track has its own player!</p>
     </header>
-
     <div class="content">
-      <p class="intro">Music for drawing, daydreaming, making characters, and letting one idea turn into approximately 500 more. Start the soundtrack and let it play in the background. ✨</p>
-
-      <section class="now-playing" aria-label="Background music player">
-        <p class="now-playing-label">Now playing</p>
-        <h2 id="current-track">PEGGY — HERETIC</h2>
-        <button class="start-button" id="toggle-playback" type="button">Start background music</button>
-        <p class="playback-status" id="playback-status" role="status" aria-live="polite">Trying to start the soundtrack…</p>
-        <audio id="music-player" controls preload="none" autoplay aria-label="Background music controls">
+      <p class="note">No jukebox, no playlist controls — just three individual audio players. You can play whichever one you want.</p>
+      <section class="track">
+        <h2>01 · PEGGY — HERETIC</h2>
+        <p class="artist">PEGGY</p>
+        <audio controls preload="none">
           <source src="assets/PEGGY-HERETIC.mp3" type="audio/mpeg">
           Your browser does not support the audio player.
         </audio>
       </section>
-
-      <h2>♫ The mixtape</h2>
-      <section class="track" aria-labelledby="track-one">
-        <div class="track-info">
-          <span class="track-number">SIDE A · 01</span>
-          <h2 id="track-one">PEGGY — HERETIC</h2>
-          <p class="artist">PEGGY</p>
-        </div>
-        <button class="track-button" type="button" data-track="0" aria-pressed="true">Play this</button>
+      <section class="track">
+        <h2>02 · Abnormality Dancing Girl Feat. flower</h2>
+        <p class="artist">mapledseal</p>
+        <audio controls preload="none">
+          <source src="assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower%20(1).mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+        </audio>
       </section>
-
-      <section class="track" aria-labelledby="track-two">
-        <div class="track-info">
-          <span class="track-number">SIDE A · 02</span>
-          <h2 id="track-two">Abnormality Dancing Girl Feat. flower</h2>
-          <p class="artist">mapledseal</p>
-        </div>
-        <button class="track-button" type="button" data-track="1" aria-pressed="false">Play this</button>
+      <section class="track">
+        <h2>03 · Gundam X — Dreams (First Opening)</h2>
+        <p class="artist">vmc62</p>
+        <audio controls preload="none">
+          <source src="assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+        </audio>
       </section>
-
-      <section class="track" aria-labelledby="track-three">
-        <div class="track-info">
-          <span class="track-number">SIDE B · 01</span>
-          <h2 id="track-three">Gundam X — Dreams (First Opening)</h2>
-          <p class="artist">vmc62</p>
-        </div>
-        <button class="track-button" type="button" data-track="2" aria-pressed="false">Play this</button>
-      </section>
-
-      <p class="listening-note">The mixtape plays in order and starts over after the last song. ♡</p>
+      <footer>✧ made with creativity &amp; a little retro-web magic ✧<br><a href="https://github.com/Read-Bio-SimplyCrepe/Read-Bio-SimplyCrepe">back to the GitHub profile</a></footer>
     </div>
   </section>
-
-  <footer>
-    ✧ made with creativity, curiosity &amp; a little retro-web magic ✧<br>
-    <a href="https://github.com/Read-Bio-SimplyCrepe/Read-Bio-SimplyCrepe">Visit the rest of my bio</a>
-  </footer>
 </main>
-<script>
-  const tracks = [
-    { title: "PEGGY — HERETIC", src: "assets/PEGGY-HERETIC.mp3" },
-    { title: "Abnormality Dancing Girl Feat. flower", src: "assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower%20(1).mp3" },
-    { title: "Gundam X — Dreams (First Opening)", src: "assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).mp3" }
-  ];
-  const player = document.querySelector("#music-player");
-  const title = document.querySelector("#current-track");
-  const toggle = document.querySelector("#toggle-playback");
-  const status = document.querySelector("#playback-status");
-  const trackButtons = [...document.querySelectorAll(".track-button")];
-  let currentIndex = 0;
-
-  function showTrack(index) {
-    currentIndex = index;
-    title.textContent = tracks[index].title;
-    trackButtons.forEach((button, buttonIndex) => {
-      const selected = buttonIndex === index;
-      button.setAttribute("aria-pressed", String(selected));
-      button.textContent = selected ? "Selected" : "Play this";
-    });
-  }
-
-  function playTrack(index) {
-    showTrack(index);
-    player.src = tracks[index].src;
-    player.load();
-    player.play().catch(() => {
-      status.textContent = "Your browser blocked autoplay. Press “Start background music” to listen.";
-    });
-  }
-
-  toggle.addEventListener("click", () => {
-    if (player.paused) {
-      player.play().catch(() => {
-        status.textContent = "Playback could not start. Try using the player controls below.";
-      });
-    } else {
-      player.pause();
-    }
-  });
-
-  player.addEventListener("play", () => {
-    toggle.textContent = "Pause background music";
-    status.textContent = `Playing ${tracks[currentIndex].title}`;
-  });
-  player.addEventListener("pause", () => {
-    toggle.textContent = "Start background music";
-    status.textContent = "Music paused.";
-  });
-  player.addEventListener("ended", () => playTrack((currentIndex + 1) % tracks.length));
-  player.addEventListener("error", () => {
-    status.textContent = "This track could not be loaded. Try another song from the mixtape.";
-  });
-  trackButtons.forEach(button => {
-    button.addEventListener("click", () => playTrack(Number(button.dataset.track)));
-  });
-
-  player.play().catch(() => {
-    status.textContent = "Autoplay may be blocked by your browser. Press “Start background music” to listen.";
-  });
-</script>
 </body>
 </html>
