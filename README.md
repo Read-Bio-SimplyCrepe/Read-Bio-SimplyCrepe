@@ -87,17 +87,47 @@ I'm learning and experimenting with web development, especially ways to make pag
 
 ## ✨ Blinkie collection
 
-A tiny collection of custom animated badges made for this profile! They're original SVG blinkies stored in this repository, so the images are hosted alongside the README.
+WELCOME TO THE BLINKIE WALL!! There are now **26 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
 
 <div align="center">
 
-<img src="assets/blinkies/artist-mode.svg" alt="Artist mode blinkie"> <img src="assets/blinkies/creative-chaos.svg" alt="Creative chaos blinkie">
+### 🎨 CREATIVE CREATURE
 
-<br>
+<img src="assets/blinkies/artist-mode.svg" alt="Artist mode"> <img src="assets/blinkies/pixel-artist.svg" alt="Pixel artist"> <img src="assets/blinkies/animation-nerd.svg" alt="Animation nerd">
 
-<img src="assets/blinkies/indie-animation.svg" alt="Independently animated blinkie"> <img src="assets/blinkies/ichor-warning.svg" alt="Ichor inside blinkie">
+<img src="assets/blinkies/character-designer.svg" alt="Character designer"> <img src="assets/blinkies/worldbuilder.svg" alt="Worldbuilder"> <img src="assets/blinkies/lore-keeper.svg" alt="Lore keeper">
+
+<img src="assets/blinkies/indie-animation.svg" alt="Indie animation"> <img src="assets/blinkies/indie-games.svg" alt="Indie games"> <img src="assets/blinkies/music-brain.svg" alt="Music brain">
+
+### 🍬 DANDY'S WORLD CORNER
+
+<img src="assets/blinkies/dandys-world.svg" alt="Dandy's World"> <img src="assets/blinkies/toon-collector.svg" alt="Toon collector"> <img src="assets/blinkies/eclipse-fan.svg" alt="Eclipse fan">
+
+<img src="assets/blinkies/eclipse-enjoyer.svg" alt="Eclipse enjoyer"> <img src="assets/blinkies/rodger-detective.svg" alt="Rodger detective"> <img src="assets/blinkies/rodger-fan.svg" alt="Rodger fan">
+
+### 🌌 RIFT WATCH & ICHOR
+
+<img src="assets/blinkies/rift-watch.svg" alt="Rift Watch"> <img src="assets/blinkies/ichor-core.svg" alt="Ichor core"> <img src="assets/blinkies/ichor-warning.svg" alt="Ichor warning">
+
+<img src="assets/blinkies/moonflower.svg" alt="Moonflower"> <img src="assets/blinkies/night-owl.svg" alt="Night owl"> <img src="assets/blinkies/horror-game-dev.svg" alt="Horror game developer">
+
+### 💫 THE PERSONALITY SECTION
+
+<img src="assets/blinkies/creative-chaos.svg" alt="Creative chaos"> <img src="assets/blinkies/rainbow-brain.svg" alt="Rainbow brain"> <img src="assets/blinkies/silly-mode.svg" alt="Silly mode">
+
+<img src="assets/blinkies/too-many-ideas.svg" alt="Too many ideas"> <img src="assets/blinkies/coffee-powered.svg" alt="Creativity powered"> <img src="assets/blinkies/puppet-fan.svg" alt="Puppet fan">
+
+<img src="assets/blinkies/digital-chaos.svg" alt="Digital chaos"> <img src="assets/blinkies/soft-aesthetic.svg" alt="Soft aesthetic"> <img src="assets/blinkies/made-with-love.svg" alt="Made with love">
+
+<img src="assets/blinkies/github-gremlin.svg" alt="GitHub gremlin"> <img src="assets/blinkies/creative-soul.svg" alt="Creative soul">
 
 </div>
+
+**Want to use one?** Copy its image path from `assets/blinkies/` and add it to your own Markdown or HTML. Example:
+
+```html
+<img src="assets/blinkies/artist-mode.svg" alt="Artist mode">
+```
 
 ## 🌷 Thanks for visiting!!
 
