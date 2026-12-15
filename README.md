@@ -63,6 +63,8 @@ A few of the things you'll probably see around my projects:
 
 <div align="center">
 
+<img src="assets/dandy-world-custom-divider.svg" width="100%" alt="Custom Dandy's World-inspired garden artwork divider">
+
 ### Welcome to the garden!
 <img src="assets/Banner.gif" width="88%" alt="Animated garden banner">
 
