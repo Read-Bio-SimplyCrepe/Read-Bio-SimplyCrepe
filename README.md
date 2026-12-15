@@ -65,56 +65,12 @@ A non-exhaustive collection of things I enjoy:
 
 ## 🍬 The Dandy's World corner
 
-<div align="center">
-
-<img src="assets/dandy-world-custom-divider.svg" width="100%" alt="Custom Dandy's World-inspired garden divider">
-
-### WELCOME TO THE GARDEN!!
-
-<img src="assets/download1.png" width="86%" alt="Animated garden banner">
-
-</div>
-
 Dandy's World is one of my current favorite creative rabbit holes. I love exploring its characters, visual designs, atmosphere, and the contrast between its bright presentation and unsettling elements.
-
-### 🌟 A few favorite toons
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="https://fsbujcq7ooay4xqo-73121366251.shopifypreview.com/cdn/shop/files/2_58e97f8a-6378-422f-b7f9-ce7e7e72afc3.png" width="88%" alt="Dandy official character artwork"><br>
-<b>🌼 Dandy</b><br>
-<sub><a href="https://dandysworld.gg/pages/942685413">Official character gallery</a></sub>
-</td>
-<td align="center" width="50%">
-<img src="https://fsbujcq7ooay4xqo-73121366251.shopifypreview.com/cdn/shop/files/5_a5a52440-6535-42f8-96b4-714db5aa114a.png" width="88%" alt="Astro official character artwork"><br>
-<b>🌙 Astro</b><br>
-<sub><a href="https://dandysworld.gg/pages/942685413">Official character gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<img src="https://dandysworld.gg/cdn/shop/files/18_05076528-1901-4738-a0aa-aa7002151389.png?v=1737657570&width=1200" width="88%" alt="Rodger official character artwork"><br>
-<b>🔎 Rodger</b><br>
-<sub><a href="https://dandysworld.gg/pages/942685413">Official character gallery</a></sub>
-</td>
-<td align="center" width="50%">
-<img src="https://cdn.shopify.com/s/files/1/0731/2136/6251/files/eclipse.png" width="88%" alt="Eclipse official character artwork"><br>
-<b>🌘 Eclipse</b><br>
-<sub><a href="https://dandysworld.gg/pages/942685413">Official character gallery</a></sub>
-</td>
-</tr>
-</table>
-
-</div>
 
 **Favorite toons:** Eclipse and Rodger. 🌘🔎
 
 **Things I like creating:** character-inspired designs, alternate forms, AU concepts, renders, references, lore, and fan-made themes.
 
-**Artwork credit:** The character artwork above is official promotional artwork by **BlushCrunch Studio LLC**, displayed from the [official Dandy's World character gallery](https://dandysworld.gg/pages/942685413). All characters and artwork belong to their respective creators. I do not claim ownership.
 
 *This is a personal fan profile, not an official Dandy's World page.*
 
