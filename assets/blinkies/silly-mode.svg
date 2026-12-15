@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="20" viewBox="0 0 150 20" role="img" aria-label="SILLY MODE blinkie">
+  <defs>
+    <linearGradient id="g"><stop stop-color="#ffb4c9"><animate attributeName="stop-color" values="#ffb4c9;#ffdf87;#ffb4c9" dur="3.2s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ffdf87"><animate attributeName="stop-color" values="#ffdf87;#ffb4c9;#ffdf87" dur="3.2s" repeatCount="indefinite"/></stop></linearGradient>
+    <pattern id="p" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6M-2 2L2 6M4-2L8 2" stroke="#fff7f9" stroke-opacity=".18" stroke-width="1"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="149" height="19" rx="3" fill="#3b2034" stroke="#ffb4c9"/>
+  <rect x="2" y="2" width="146" height="16" rx="2" fill="url(#g)"/><rect x="2" y="2" width="146" height="16" rx="2" fill="url(#p)"/>
+  <text x="11" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff7f9">!!!</text>
+  <text x="80" y="13.7" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="bold" letter-spacing=".15" fill="#fff7f9">SILLY MODE</text>
+  <text x="139" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff7f9">!!!</text>
+  <path d="M3 3H147" stroke="#fff7f9" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".15;.65;.15" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>
