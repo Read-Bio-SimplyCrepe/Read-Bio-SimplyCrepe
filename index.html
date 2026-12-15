@@ -4,107 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7c9e7">
-  <title>Crepe's Mixtape Cabinet</title>
+  <title>Crepe's Music Corner</title>
   <style>
-    :root{color-scheme:light;--ink:#4c3154;--pink:#f7c9e7;--hot:#d85ca7;--lav:#d9d0ff;--cream:#fff9ed;--mint:#c9f3df}
+    :root{color-scheme:light;--ink:#4c3154;--pink:#f7c9e7;--hot:#d85ca7;--lav:#d9d0ff;--cream:#fff9ed}
     *{box-sizing:border-box}
     body{margin:0;min-height:100vh;padding:28px 16px;color:var(--ink);font:16px/1.5 "Trebuchet MS",Verdana,sans-serif;background-color:#f9e8f3;background-image:radial-gradient(#d88cbd 1px,transparent 1px),linear-gradient(135deg,#fff2fa,#e9e2ff);background-size:14px 14px,auto}
     main{width:min(760px,100%);margin:0 auto}
     .window{background:var(--cream);border:3px solid var(--ink);border-radius:15px;box-shadow:8px 8px 0 #a86e9a;overflow:hidden}
-    header{padding:18px 22px;background:linear-gradient(90deg,var(--pink),var(--lav));border-bottom:3px solid var(--ink)}
+    header{padding:20px 22px;background:linear-gradient(90deg,var(--pink),var(--lav));border-bottom:3px solid var(--ink)}
     .eyebrow{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
     h1{margin:4px 0;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1}
     header p{margin:7px 0 0}
     .content{padding:22px}
-    .deck{border:2px dashed #b77ba8;border-radius:12px;padding:18px;background:#fff}
-    .screen{padding:16px;border:2px solid var(--ink);border-radius:9px;background:linear-gradient(135deg,#32263d,#51405e);color:#fff;text-align:center}
-    .screen small{color:#f6c7e6;letter-spacing:.12em;text-transform:uppercase}
-    #nowPlaying{font-size:1.25rem;font-weight:800;margin:7px 0 2px;overflow-wrap:anywhere}
-    #artist{margin:0;color:#e8d9f3}
-    audio{width:100%;margin-top:16px;accent-color:var(--hot)}
-    .controls{display:flex;justify-content:center;gap:10px;margin-top:12px;flex-wrap:wrap}
-    button{font:inherit;font-weight:800;color:var(--ink);background:var(--pink);border:2px solid var(--ink);border-radius:8px;padding:9px 15px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
-    button:hover{transform:translateY(-1px);background:#f9d9ec}
-    button:focus-visible,.track:focus-visible{outline:3px solid #8050b3;outline-offset:3px}
-    .playlist{margin-top:22px}
-    h2{font-size:1.1rem;margin:0 0 10px}
-    .track{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:8px 0;background:#fff;border:2px solid #c99abd;box-shadow:none}
-    .track[aria-current="true"]{background:var(--mint);border-color:var(--ink)}
-    .num{font-size:.8rem;background:var(--lav);border-radius:5px;padding:4px 7px}
-    .track-name{flex:1}
-    .track small{display:block;font-weight:400;opacity:.8}
-    footer{text-align:center;font-size:.82rem;margin-top:18px}
+    .note{margin:0 0 18px}
+    .track{padding:16px;margin:14px 0;background:#fff;border:2px solid #c99abd;border-radius:11px}
+    .track h2{font-size:1.05rem;margin:0}
+    .artist{margin:2px 0 8px;color:#795d7e;font-size:.9rem}
+    audio{display:block;width:100%;margin-top:10px;accent-color:var(--hot)}
+    footer{text-align:center;font-size:.82rem;margin-top:20px}
     a{color:#8b3975}
-    @media(max-width:480px){.content{padding:15px}.track{padding:8px}.controls button{flex:1}}
+    @media(max-width:480px){.content{padding:15px}.track{padding:13px}}
   </style>
 </head>
 <body>
 <main>
-  <section class="window" aria-label="Mixtape player">
+  <section class="window" aria-label="Music corner">
     <header>
-      <div class="eyebrow">✦ CREPE'S PERSONAL MIXTAPE ✦</div>
-      <h1>♡ Mixtape Cabinet ♡</h1>
-      <p>A tiny corner of the old internet. Pick a track and press play!</p>
+      <div class="eyebrow">✦ CREPE'S PERSONAL MUSIC CORNER ✦</div>
+      <h1>♫ A few tracks I like ♫</h1>
+      <p>Choose a song and press play. Each track has its own player!</p>
     </header>
     <div class="content">
-      <div class="deck">
-        <div class="screen" aria-live="polite">
-          <small>now playing</small>
-          <div id="nowPlaying">Select a track</div>
-          <p id="artist">♪ ready when you are ♪</p>
-        </div>
-        <audio id="player" controls preload="none">
+      <p class="note">No jukebox, no playlist controls — just three individual audio players. You can play whichever one you want.</p>
+      <section class="track">
+        <h2>01 · PEGGY — HERETIC</h2>
+        <p class="artist">PEGGY</p>
+        <audio controls preload="none">
+          <source src="assets/PEGGY-HERETIC.mp3" type="audio/mpeg">
           Your browser does not support the audio player.
         </audio>
-        <div class="controls">
-          <button id="prev" type="button" aria-label="Previous track">⏮ PREV</button>
-          <button id="play" type="button">▶ PLAY</button>
-          <button id="next" type="button" aria-label="Next track">NEXT ⏭</button>
-        </div>
-      </div>
-      <section class="playlist" aria-label="Playlist">
-        <h2>▸ THE PLAYLIST</h2>
-        <div id="tracks">
-          <button class="track" type="button" data-index="0"><span class="num">01</span><span class="track-name">PEGGY - HERETIC<small>PEGGY</small></span><span>♫</span></button>
-          <button class="track" type="button" data-index="1"><span class="num">02</span><span class="track-name">Abnormality Dancing Girl Feat.flower<small>mapledseal</small></span><span>♫</span></button>
-          <button class="track" type="button" data-index="2"><span class="num">03</span><span class="track-name">Gundam X - Dreams (First Opening)<small>vmc62</small></span><span>♫</span></button>
-        </div>
+      </section>
+      <section class="track">
+        <h2>02 · Abnormality Dancing Girl Feat. flower</h2>
+        <p class="artist">mapledseal</p>
+        <audio controls preload="none">
+          <source src="assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower%20(1).mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+        </audio>
+      </section>
+      <section class="track">
+        <h2>03 · Gundam X — Dreams (First Opening)</h2>
+        <p class="artist">vmc62</p>
+        <audio controls preload="none">
+          <source src="assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).mp3" type="audio/mpeg">
+          Your browser does not support the audio player.
+        </audio>
       </section>
       <footer>✧ made with creativity &amp; a little retro-web magic ✧<br><a href="https://github.com/Read-Bio-SimplyCrepe/Read-Bio-SimplyCrepe">back to the GitHub profile</a></footer>
     </div>
   </section>
 </main>
-<script>
-  const songs = [
-    {title:"PEGGY - HERETIC", artist:"PEGGY", src:"assets/PEGGY%20-%20HERETIC.m4a"},
-    {title:"Abnormality Dancing Girl Feat.flower", artist:"mapledseal", src:"assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower.m4a"},
-    {title:"Gundam X - Dreams (First Opening)", artist:"vmc62", src:"assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).m4a"}
-  ];
-  const player=document.getElementById("player");
-  const title=document.getElementById("nowPlaying");
-  const artist=document.getElementById("artist");
-  const playButton=document.getElementById("play");
-  const trackButtons=[...document.querySelectorAll(".track")];
-  let current=-1;
-  function selectTrack(index,autoplay=true){
-    current=(index+songs.length)%songs.length;
-    const song=songs[current];
-    player.src=song.src;
-    title.textContent=song.title;
-    artist.textContent="by "+song.artist;
-    trackButtons.forEach((button,i)=>button.setAttribute("aria-current",String(i===current)));
-    if(autoplay) player.play().catch(()=>{});
-  }
-  trackButtons.forEach(button=>button.addEventListener("click",()=>selectTrack(Number(button.dataset.index))));
-  document.getElementById("prev").addEventListener("click",()=>selectTrack(current<0?0:current-1));
-  document.getElementById("next").addEventListener("click",()=>selectTrack(current<0?0:current+1));
-  playButton.addEventListener("click",()=>{
-    if(current<0) selectTrack(0,false);
-    if(player.paused) player.play().catch(()=>{}); else player.pause();
-  });
-  player.addEventListener("play",()=>playButton.textContent="Ⅱ PAUSE");
-  player.addEventListener("pause",()=>playButton.textContent="▶ PLAY");
-  player.addEventListener("ended",()=>selectTrack(current+1));
-</script>
 </body>
 </html>
