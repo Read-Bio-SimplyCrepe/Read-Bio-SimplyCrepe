@@ -39,14 +39,13 @@ I have a soft spot for colorful character-driven worlds, indie animation, expres
 
 <div align="center">
 
-### 🎧 CURRENTLY PLAYING
+### 🎧 MY MIXTAPE CABINET
 
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1234666465&color=%23b88eb2&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-<div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;"><a href="https://soundcloud.com/mapledseal" title="mapledseal">mapledseal</a> · <a href="https://soundcloud.com/mapledseal/abnormality-dancing-girl-featflower" title="Abnormality Dancing Girl Feat.flower">Abnormality Dancing Girl Feat.flower</a></div>
+I made a little retro music player with all three tracks stored in `assets/`.
 
-[Listen to “Abnormality Dancing Girl Feat.flower” on SoundCloud](https://soundcloud.com/mapledseal/abnormality-dancing-girl-featflower)
+**[♡ OPEN THE MIXTAPE PLAYER ♡](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/)**
 
-</div>
+<sub>GitHub Pages must be enabled for the player link to work. The README itself cannot play local audio inline.</sub>
 
 ## 💖 Things that live in my brain
 
