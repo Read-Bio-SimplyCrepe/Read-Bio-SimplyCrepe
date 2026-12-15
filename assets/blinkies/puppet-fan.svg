@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="20" viewBox="0 0 150 20" role="img" aria-label="PUPPET FAN blinkie">
+  <defs>
+    <linearGradient id="g"><stop stop-color="#f6c3a0"><animate attributeName="stop-color" values="#f6c3a0;#b6e1be;#f6c3a0" dur="3.2s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#b6e1be"><animate attributeName="stop-color" values="#b6e1be;#f6c3a0;#b6e1be" dur="3.2s" repeatCount="indefinite"/></stop></linearGradient>
+    <pattern id="p" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6M-2 2L2 6M4-2L8 2" stroke="#fff8f0" stroke-opacity=".18" stroke-width="1"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="149" height="19" rx="3" fill="#34213d" stroke="#f6c3a0"/>
+  <rect x="2" y="2" width="146" height="16" rx="2" fill="url(#g)"/><rect x="2" y="2" width="146" height="16" rx="2" fill="url(#p)"/>
+  <text x="11" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff8f0">♧</text>
+  <text x="80" y="13.7" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="bold" letter-spacing=".15" fill="#fff8f0">PUPPET FAN</text>
+  <text x="139" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff8f0">♧</text>
+  <path d="M3 3H147" stroke="#fff8f0" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".15;.65;.15" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>
