@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/github-banner.gif" width="100%" alt="Crepe's animated profile banner">
+<img src="assets/30715e608c005dbfc43bc199cb0d2ffb.gif" width="100%" alt="Crepe's animated profile banner">
 
 <br>
 
-<img src="assets/introduction.gif" width="68%" alt="Animated introduction">
+<img src="assets/download.png" width="68%" alt="Animated introduction">
 
 # ✦ HII, I'M CREPE!! ✦
 ### welcome to my very colorful corner of the internet :D
@@ -71,7 +71,7 @@ A non-exhaustive collection of things I enjoy:
 
 ### WELCOME TO THE GARDEN!!
 
-<img src="assets/Banner.gif" width="86%" alt="Animated garden banner">
+<img src="assets/download1.png" width="86%" alt="Animated garden banner">
 
 </div>
 
@@ -147,15 +147,9 @@ A tiny collection of custom animated badges made for this profile! They're origi
 
 <div align="center">
 
-<img src="assets/introduction.gif" width="44%" alt="Animated profile introduction">
-
-<br>
-
 **Thanks for stopping by my little corner of GitHub!!**
 
 Feel free to look around at the projects and experiments. Have a wonderful day!! 🌼
-
-<img src="assets/Banner.gif" width="76%" alt="Animated garden banner">
 
 <sub>✦ made with creativity, curiosity, and a little bit of ichor ✦</sub>
 
