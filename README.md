@@ -85,9 +85,29 @@ I'm learning and experimenting with web development, especially ways to make pag
 | **JavaScript** | Interactive ideas and experiments |
 | **GitHub** | Keeping projects, notes, and creations together |
 
+## 📼 Retro internet kid corner
+
+A little shrine to late-80s and 90s nostalgia: pixel gadgets, mixtapes, floppy disks, checkerboards, glitter, stars, hearts, and colorful old-web energy.
+
+<div align="center">
+
+<img src="assets/decor/retro-web-decor.svg" width="100%" alt="Retro web decorations">
+
+### 💌 STAMP COLLECTION — 49 STAMPS!
+
+<img src="assets/stamps/retro-stamp-collection.svg" width="100%" alt="49 retro postage-style stamps and stickers">
+
+### 💗 A LITTLE MESSAGE
+
+<img src="assets/blinkies/love-you-r-and-k.svg" alt="LOVE YOU R AND K!! .plat">
+
+</div>
+
+---
+
 ## ✨ Blinkie collection
 
-WELCOME TO THE BLINKIE WALL!! There are now **104 custom animated SVG blinkies** in this repo, including a new 40-blinkie expansion sheet with Dandy and system-themed designs. They're hosted locally and grouped by vibe so they're easy to browse. :D
+WELCOME TO THE BLINKIE WALL!! There are now **105 custom animated SVG blinkies** in this repo, including a new 40-blinkie expansion sheet with Dandy and system-themed designs. They're hosted locally and grouped by vibe so they're easy to browse. :D
 
 <div align="center">
 
