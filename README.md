@@ -37,15 +37,15 @@ I have a soft spot for colorful character-driven worlds, indie animation, expres
 | **Things I'm learning** | HTML, CSS, JavaScript & GitHub |
 | **General energy** | Creative chaos with a side of ✨ silly ✨ |
 
-<div align="center">
+## 🎧 A LITTLE MUSIC CORNER
 
-### 🎧 MY MIXTAPE CABINET
+A few tracks I like! Click any title to open the audio directly in your browser — no playlist or jukebox needed. Press play in the browser's audio player.
 
-I made a little retro music player with all three tracks stored in `assets/`.
+- [♫ PEGGY — HERETIC](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/PEGGY%20-%20HERETIC.m4a)
+- [♫ mapledseal — Abnormality Dancing Girl Feat. flower](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower.m4a)
+- [♫ vmc62 — Gundam X - Dreams (First Opening)](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).m4a)
 
-**[♡ OPEN THE MIXTAPE PLAYER ♡](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/)**
-
-<sub>GitHub Pages must be enabled for the player link to work. The README itself cannot play local audio inline.</sub>
+---
 
 ## 💖 Things that live in my brain
 
