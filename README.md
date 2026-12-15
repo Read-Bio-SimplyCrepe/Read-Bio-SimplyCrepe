@@ -41,9 +41,6 @@ I have a soft spot for colorful character-driven worlds, indie animation, expres
 
 A few tracks I like! Click any title to open the audio directly in your browser — no playlist or jukebox needed. Press play in the browser's audio player.
 
-- [♫ PEGGY — HERETIC](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/PEGGY%20-%20HERETIC.m4a)
-- [♫ mapledseal — Abnormality Dancing Girl Feat. flower](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/mapledseal%20-%20Abnormality%20Dancing%20Girl%20Feat.flower.m4a)
-- [♫ vmc62 — Gundam X - Dreams (First Opening)](https://read-bio-simplycrepe.github.io/Read-Bio-SimplyCrepe/assets/vmc62%20-%20Gundam%20X%20-%20Dreams%20(First%20Opening).m4a)
 
 ---
 
