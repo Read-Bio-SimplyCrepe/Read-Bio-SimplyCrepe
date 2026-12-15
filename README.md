@@ -87,7 +87,7 @@ I'm learning and experimenting with web development, especially ways to make pag
 
 ## ✨ Blinkie collection
 
-WELCOME TO THE BLINKIE WALL!! There are now **26 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
+WELCOME TO THE BLINKIE WALL!! There are now **32 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
 
 <div align="center">
 
