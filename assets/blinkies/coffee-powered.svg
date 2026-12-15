@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="20" viewBox="0 0 150 20" role="img" aria-label="CREATIVITY POWERED blinkie">
+  <defs>
+    <linearGradient id="g"><stop stop-color="#d6b18a"><animate attributeName="stop-color" values="#d6b18a;#f4d6a4;#d6b18a" dur="3.2s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#f4d6a4"><animate attributeName="stop-color" values="#f4d6a4;#d6b18a;#f4d6a4" dur="3.2s" repeatCount="indefinite"/></stop></linearGradient>
+    <pattern id="p" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0L6 6M-2 2L2 6M4-2L8 2" stroke="#fff8ed" stroke-opacity=".18" stroke-width="1"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="149" height="19" rx="3" fill="#30243a" stroke="#d6b18a"/>
+  <rect x="2" y="2" width="146" height="16" rx="2" fill="url(#g)"/><rect x="2" y="2" width="146" height="16" rx="2" fill="url(#p)"/>
+  <text x="11" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff8ed">☕</text>
+  <text x="80" y="13.7" text-anchor="middle" font-family="monospace" font-size="9.5" font-weight="bold" letter-spacing=".15" fill="#fff8ed">CREATIVITY POWERED</text>
+  <text x="139" y="14" text-anchor="middle" font-family="monospace" font-size="11" fill="#fff8ed">☕</text>
+  <path d="M3 3H147" stroke="#fff8ed" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".15;.65;.15" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>
