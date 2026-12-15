@@ -87,7 +87,7 @@ I'm learning and experimenting with web development, especially ways to make pag
 
 ## ✨ Blinkie collection
 
-WELCOME TO THE BLINKIE WALL!! There are now **64 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
+WELCOME TO THE BLINKIE WALL!! There are now **104 custom animated SVG blinkies** in this repo, including a new 40-blinkie expansion sheet with Dandy and system-themed designs. They're hosted locally and grouped by vibe so they're easy to browse. :D
 
 <div align="center">
 
@@ -121,6 +121,10 @@ WELCOME TO THE BLINKIE WALL!! There are now **64 custom animated SVG blinkies** 
 
 <img src="assets/blinkies/github-gremlin.svg" alt="GitHub gremlin"> <img src="assets/blinkies/creative-soul.svg" alt="Creative soul">
 
+
+### 🌼 THE 40-BLINKIE EXPANSION
+
+<img src="assets/blinkies/40-more-blinkies.svg" alt="Forty new animated blinkies, including Literally Dandy IRL and system-themed designs">
 
 ### 🌈 THE NEW BLINKIE DROP
 
