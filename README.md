@@ -122,11 +122,7 @@ WELCOME TO THE BLINKIE WALL!! There are now **104 custom animated SVG blinkies**
 <img src="assets/blinkies/github-gremlin.svg" alt="GitHub gremlin"> <img src="assets/blinkies/creative-soul.svg" alt="Creative soul">
 
 
-### 🌼 THE 40-BLINKIE EXPANSION
-
-<img src="assets/blinkies/40-more-blinkies.svg" alt="Forty new animated blinkies, including Literally Dandy IRL and system-themed designs">
-
-### 🌈 THE NEW BLINKIE DROP
+### 🌈 MORE BLINKIES
 
 <img src="assets/blinkies/dandys-world.svg" alt="Dandy's World"> <img src="assets/blinkies/toon-collector.svg" alt="Toon collector"> <img src="assets/blinkies/rodger-fan.svg" alt="Rodger fan"> <img src="assets/blinkies/eclipse-enjoyer.svg" alt="Eclipse enjoyer">
 
