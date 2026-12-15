@@ -87,7 +87,7 @@ I'm learning and experimenting with web development, especially ways to make pag
 
 ## ✨ Blinkie collection
 
-WELCOME TO THE BLINKIE WALL!! There are now **32 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
+WELCOME TO THE BLINKIE WALL!! There are now **64 custom animated SVG blinkies** in this repo. They're hosted locally and grouped by vibe so they're easy to browse. :D
 
 <div align="center">
 
@@ -120,6 +120,25 @@ WELCOME TO THE BLINKIE WALL!! There are now **32 custom animated SVG blinkies** 
 <img src="assets/blinkies/digital-chaos.svg" alt="Digital chaos"> <img src="assets/blinkies/soft-aesthetic.svg" alt="Soft aesthetic"> <img src="assets/blinkies/made-with-love.svg" alt="Made with love">
 
 <img src="assets/blinkies/github-gremlin.svg" alt="GitHub gremlin"> <img src="assets/blinkies/creative-soul.svg" alt="Creative soul">
+
+
+### 🌈 THE NEW BLINKIE DROP
+
+<img src="assets/blinkies/dandys-world.svg" alt="Dandy's World"> <img src="assets/blinkies/toon-collector.svg" alt="Toon collector"> <img src="assets/blinkies/rodger-fan.svg" alt="Rodger fan"> <img src="assets/blinkies/eclipse-enjoyer.svg" alt="Eclipse enjoyer">
+
+<img src="assets/blinkies/rift-watch.svg" alt="Rift Watch"> <img src="assets/blinkies/moonflower.svg" alt="Moonflower"> <img src="assets/blinkies/ichor-spotted.svg" alt="Ichor spotted"> <img src="assets/blinkies/warning-ichor.svg" alt="Ichor warning">
+
+<img src="assets/blinkies/animation-nerd.svg" alt="Animation nerd"> <img src="assets/blinkies/digital-artist.svg" alt="Digital artist"> <img src="assets/blinkies/sketchbook.svg" alt="Sketchbook full"> <img src="assets/blinkies/character-design.svg" alt="Character design">
+
+<img src="assets/blinkies/worldbuilder.svg" alt="Worldbuilder"> <img src="assets/blinkies/lore-overload.svg" alt="Lore overload"> <img src="assets/blinkies/au-maker.svg" alt="AU maker"> <img src="assets/blinkies/creative-mess.svg" alt="Creative mess">
+
+<img src="assets/blinkies/indie-games.svg" alt="Indie games"> <img src="assets/blinkies/murder-drones.svg" alt="Murder Drones"> <img src="assets/blinkies/owl-house.svg" alt="The Owl House"> <img src="assets/blinkies/digital-circus.svg" alt="Digital Circus">
+
+<img src="assets/blinkies/idea-overload.svg" alt="Idea overload"> <img src="assets/blinkies/currently-rendering.svg" alt="Currently rendering"> <img src="assets/blinkies/pixel-horror.svg" alt="Pixel horror"> <img src="assets/blinkies/game-dev.svg" alt="Game dev mode">
+
+<img src="assets/blinkies/html-goblin.svg" alt="HTML goblin"> <img src="assets/blinkies/css-chaos.svg" alt="CSS chaos"> <img src="assets/blinkies/github-gremlin.svg" alt="GitHub gremlin"> <img src="assets/blinkies/too-many-tabs.svg" alt="Too many tabs">
+
+<img src="assets/blinkies/sleepy-creator.svg" alt="Sleepy creator"> <img src="assets/blinkies/made-by-crepe.svg" alt="Made by Crepe"> <img src="assets/blinkies/stay-curious.svg" alt="Stay curious"> <img src="assets/blinkies/be-kind.svg" alt="Be kind online">
 
 </div>
 
