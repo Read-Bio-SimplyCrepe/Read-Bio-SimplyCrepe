@@ -70,6 +70,41 @@ A few of the things you'll probably see around my projects:
 
 Dandy's World is one of my current creative interests. I especially enjoy exploring the characters, visual designs, atmosphere, and the contrast between its bright presentation and its more unsettling elements.
 
+### 🌟 The toons!
+
+These character images are official promotional character artwork, embedded from the official Dandy's World store. Click a character's source credit to visit the original source page.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://fsbujcq7ooay4xqo-73121366251.shopifypreview.com/cdn/shop/files/2_58e97f8a-6378-422f-b7f9-ce7e7e72afc3.png" width="100%" alt="Official Dandy character artwork">
+<b>🌼 Dandy</b><br>
+<sub><a href="https://dandysworld.gg/pages/942685413">Source: Official Dandy's World character gallery</a></sub>
+</td>
+<td align="center" width="50%">
+<img src="https://fsbujcq7ooay4xqo-73121366251.shopifypreview.com/cdn/shop/files/5_a5a52440-6535-42f8-96b4-714db5aa114a.png" width="100%" alt="Official Astro character artwork">
+<b>🌙 Astro</b><br>
+<sub><a href="https://dandysworld.gg/pages/942685413">Source: Official Dandy's World character gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://dandysworld.gg/cdn/shop/files/18_05076528-1901-4738-a0aa-aa7002151389.png?v=1737657570&width=2000" width="100%" alt="Official Rodger character artwork">
+<b>🔎 Rodger</b><br>
+<sub><a href="https://dandysworld.gg/pages/942685413">Source: Official Dandy's World character gallery</a></sub>
+</td>
+<td align="center" width="50%">
+<img src="https://cdn.shopify.com/s/files/1/0731/2136/6251/files/eclipse.png" width="100%" alt="Official Eclipse character artwork">
+<b>🌘 Eclipse</b><br>
+<sub><a href="https://dandysworld.gg/pages/942685413">Source: Official Dandy's World character gallery</a></sub>
+</td>
+</tr>
+</table>
+
+</div>
+
 **Things I enjoy making:**
 - Character-inspired designs and redesigns.
 - Alternate forms and AU concepts.
@@ -78,6 +113,8 @@ Dandy's World is one of my current creative interests. I especially enjoy explor
 - Fan-made themes and other little projects.
 
 **Favorite toons:** Eclipse and Rodger 🌙 🔎
+
+**Artwork credits & ownership:** Character artwork is by **BlushCrunch Studio LLC**, sourced from the [official Dandy's World character gallery](https://dandysworld.gg/pages/942685413). The characters and artwork belong to their respective creators. Images are displayed here for fan-profile purposes; I do not claim ownership.
 
 *This section is about my fan interests and creations; it is not an official Dandy's World page.*
 
